@@ -1,0 +1,46 @@
+{
+ "cfg": {
+  "seed": 2026,
+  "n_folds": 5,
+  "crop": 192,
+  "img": 128,
+  "n_slices": 24,
+  "gan_base": 32,
+  "tf_depth": 2,
+  "tf_heads": 4,
+  "gan_epochs": 25,
+  "gan_bs": 16,
+  "gan_lr": 0.0002,
+  "lam_l1": 100.0,
+  "lam_adv": 1.0,
+  "lam_edge": 10.0,
+  "lam_fft": 5.0,
+  "fft_r": 0.2,
+  "seg_base": 32,
+  "seg_epochs": 30,
+  "seg_bs": 32,
+  "seg_lr": 0.001,
+  "ce_w": [
+   0.2,
+   1.0,
+   1.0,
+   3.0
+  ],
+  "cam_max_slices": 200,
+  "cam_min_et_px": 20,
+  "ablation_fold": 0,
+  "time_budget_h": 11.0,
+  "n_boot": 10000
+ },
+ "smoke": false,
+ "torch": "2.11.0+cu130",
+ "python": "3.13.16",
+ "device": "cuda",
+ "gpu": "Tesla T4",
+ "cudnn_benchmark": true,
+ "started": "2026-12-06 15:38:36",
+ "ssim_check": {
+  "skimage": 0.9465940029532821,
+  "torch": 0.9465939998626709
+ }
+}

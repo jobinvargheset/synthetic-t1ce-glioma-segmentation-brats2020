@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Does synthetic contrast enhancement help glioma segmentation? A pre-specified, cross-fitted evaluation of transformer-GAN T1ce synthesis on BraTS 2020"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/synthetic-t1ce-glioma-segmentation-brats2020"
+keywords:
+  - "Glioma"
+  - "Brain tumour segmentation"
+  - "Contrast-enhanced MRI"
+  - "Image synthesis"
+  - "Generative adversarial network"
+  - "BraTS 2020"
+preferred-citation:
+  type: article
+  title: "Does synthetic contrast enhancement help glioma segmentation? A pre-specified, cross-fitted evaluation of transformer-GAN T1ce synthesis on BraTS 2020"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: submitted

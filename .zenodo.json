@@ -1,0 +1,16 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Does synthetic contrast enhancement help glioma segmentation? A pre-specified, cross-fitted evaluation of transformer-GAN T1ce synthesis on BraTS 2020",
+  "description": "Kaggle notebook, pre-specified design, complete run outputs and figure scripts for the article \"Does synthetic contrast enhancement help glioma segmentation? A pre-specified, cross-fitted evaluation of transformer-GAN T1ce synthesis on BraTS 2020\" (manuscript submitted to Computerized Medical Imaging and Graphics). A transformer-GAN (AA-ViT-GAN) synthesises T1ce from T1, T2 and FLAIR on all 369 BraTS 2020 training subjects; 5-fold subject-level cross-fitting ensures every synthetic image is out-of-sample. U-Nets trained with real T1ce (REAL), synthetic T1ce (SYNTH) and no contrast channel (NOCE) are compared with Wilcoxon tests and Holm correction over 9 pre-specified tests, with a parameter-matched 6-arm generator ablation, Grad-CAM and saliency. Fold-1 model weights are included.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["Glioma", "Brain tumour segmentation", "Contrast-enhanced MRI", "Image synthesis", "Generative adversarial network", "Task-based evaluation", "BraTS 2020", "Reproducibility"],
+  "language": "eng"
+}

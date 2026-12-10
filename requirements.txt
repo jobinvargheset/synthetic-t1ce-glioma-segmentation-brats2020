@@ -1,0 +1,7 @@
+# The run was made on Kaggle (NVIDIA Tesla T4, Python 3.13, PyTorch 2.11, CUDA 13.0).
+torch
+nibabel
+numpy
+scipy
+scikit-image   # optional: SSIM cross-check only
+matplotlib     # figure scripts

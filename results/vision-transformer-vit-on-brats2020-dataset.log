@@ -1,0 +1,214 @@
+[{"stream_name":"stderr","time":9.253291308,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.253336955,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.253340995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.253343566,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.897579835,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.897622064,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.897627825,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.897631094,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.824905299,"data":"[    0.0 min] device cuda Tesla T4 \n"}
+,{"stream_name":"stdout","time":24.371018630000002,"data":"[    0.0 min] root /kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData subject folders 369\n"}
+,{"stream_name":"stdout","time":99.038653939,"data":"[    1.3 min] loaded 50\n"}
+,{"stream_name":"stdout","time":173.647863747,"data":"[    2.5 min] loaded 100\n"}
+,{"stream_name":"stdout","time":249.957561598,"data":"[    3.8 min] loaded 150\n"}
+,{"stream_name":"stdout","time":323.368861444,"data":"[    5.0 min] loaded 200\n"}
+,{"stream_name":"stdout","time":396.688752632,"data":"[    6.3 min] loaded 250\n"}
+,{"stream_name":"stdout","time":469.958810669,"data":"[    7.5 min] loaded 300\n"}
+,{"stream_name":"stdout","time":555.092921202,"data":"[    8.9 min] loaded 350\n"}
+,{"stream_name":"stdout","time":597.877232761,"data":"[    9.6 min] subjects 369, slices 8855, skipped [], tumour voxels lost by crop: mean 0.0000, max 0.0003\n"}
+,{"stream_name":"stdout","time":598.414219464,"data":"[    9.6 min] SSIM check vs skimage {'skimage': 0.9465940029532821, 'torch': 0.9465939998626709}\n"}
+,{"stream_name":"stdout","time":598.758863656,"data":"[    9.6 min] === fold 1/5: train 295 subj (7079 slices), test 74 subj (1776 slices)\n"}
+,{"stream_name":"stdout","time":632.688237483,"data":"[   10.2 min]   GAN f1A epoch 1/25 G 9.735 D 0.207 L1 0.0695 (27.9 s/epoch)\n"}
+,{"stream_name":"stdout","time":688.194543157,"data":"[   11.1 min]   GAN f1A epoch 5/25 G 5.931 D 0.167 L1 0.0358 (16.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":760.485270868,"data":"[   12.3 min]   GAN f1A epoch 10/25 G 5.098 D 0.180 L1 0.0284 (15.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":832.679772747,"data":"[   13.5 min]   GAN f1A epoch 15/25 G 4.634 D 0.185 L1 0.0246 (15.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":905.851754297,"data":"[   14.7 min]   GAN f1A epoch 20/25 G 4.320 D 0.190 L1 0.0224 (15.1 s/epoch)\n"}
+,{"stream_name":"stdout","time":979.072030499,"data":"[   16.0 min]   GAN f1A epoch 25/25 G 4.185 D 0.196 L1 0.0214 (15.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":993.895137941,"data":"[   16.2 min]   GAN f1B epoch 1/25 G 10.083 D 0.226 L1 0.0731 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":1052.968343494,"data":"[   17.2 min]   GAN f1B epoch 5/25 G 5.757 D 0.176 L1 0.0341 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":1126.680730607,"data":"[   18.4 min]   GAN f1B epoch 10/25 G 4.957 D 0.186 L1 0.0273 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":1200.39324604,"data":"[   19.6 min]   GAN f1B epoch 15/25 G 4.544 D 0.190 L1 0.0238 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":1274.041720596,"data":"[   20.9 min]   GAN f1B epoch 20/25 G 4.316 D 0.192 L1 0.0220 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":1347.829477405,"data":"[   22.1 min]   GAN f1B epoch 25/25 G 4.183 D 0.197 L1 0.0212 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":1388.264889395,"data":"[   22.8 min]   U-Net f1 REAL epoch 1/30 loss 0.6045 (22.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":1527.210858698,"data":"[   25.1 min]   U-Net f1 REAL epoch 10/30 loss 0.1968 (16.1 s/epoch)\n"}
+,{"stream_name":"stdout","time":1681.674393946,"data":"[   27.7 min]   U-Net f1 REAL epoch 20/30 loss 0.1561 (15.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":1836.425108607,"data":"[   30.2 min]   U-Net f1 REAL epoch 30/30 loss 0.1423 (15.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":1855.503142091,"data":"[   30.6 min]   U-Net f1 SYNTH epoch 1/30 loss 0.6974 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":1994.243384884,"data":"[   32.9 min]   U-Net f1 SYNTH epoch 10/30 loss 0.3612 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2148.883206781,"data":"[   35.5 min]   U-Net f1 SYNTH epoch 20/30 loss 0.2658 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2303.6343345,"data":"[   38.0 min]   U-Net f1 SYNTH epoch 30/30 loss 0.2342 (15.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":2320.331210259,"data":"[   38.3 min]   U-Net f1 NOCE epoch 1/30 loss 0.7078 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2458.716496948,"data":"[   40.6 min]   U-Net f1 NOCE epoch 10/30 loss 0.3566 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2612.682402854,"data":"[   43.2 min]   U-Net f1 NOCE epoch 20/30 loss 0.2634 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2766.777059872,"data":"[   45.8 min]   U-Net f1 NOCE epoch 30/30 loss 0.2330 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":2778.686803314,"data":"[   46.0 min] fold 1 done in 36.3 min\n"}
+,{"stream_name":"stdout","time":2778.690497285,"data":"[   46.0 min] === fold 2/5: train 295 subj (7079 slices), test 74 subj (1776 slices)\n"}
+,{"stream_name":"stdout","time":2793.358244003,"data":"[   46.2 min]   GAN f2A epoch 1/25 G 10.384 D 0.204 L1 0.0752 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":2851.786453642,"data":"[   47.2 min]   GAN f2A epoch 5/25 G 5.952 D 0.167 L1 0.0362 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":2924.651061821,"data":"[   48.4 min]   GAN f2A epoch 10/25 G 5.090 D 0.185 L1 0.0287 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":2997.661659556,"data":"[   49.6 min]   GAN f2A epoch 15/25 G 4.645 D 0.186 L1 0.0247 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":3070.637348707,"data":"[   50.8 min]   GAN f2A epoch 20/25 G 4.397 D 0.185 L1 0.0226 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":3143.685648755,"data":"[   52.0 min]   GAN f2A epoch 25/25 G 4.261 D 0.192 L1 0.0217 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":3158.42552335,"data":"[   52.3 min]   GAN f2B epoch 1/25 G 9.726 D 0.212 L1 0.0692 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3217.315271615,"data":"[   53.3 min]   GAN f2B epoch 5/25 G 5.796 D 0.171 L1 0.0346 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3290.929314436,"data":"[   54.5 min]   GAN f2B epoch 10/25 G 5.021 D 0.181 L1 0.0278 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3364.623035383,"data":"[   55.7 min]   GAN f2B epoch 15/25 G 4.528 D 0.190 L1 0.0238 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3438.321633547,"data":"[   56.9 min]   GAN f2B epoch 20/25 G 4.310 D 0.195 L1 0.0221 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3512.058463121,"data":"[   58.2 min]   GAN f2B epoch 25/25 G 4.171 D 0.198 L1 0.0212 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":3541.509212777,"data":"[   58.7 min]   U-Net f2 REAL epoch 1/30 loss 0.6237 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":3680.596907603,"data":"[   61.0 min]   U-Net f2 REAL epoch 10/30 loss 0.1921 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":3834.58976414,"data":"[   63.6 min]   U-Net f2 REAL epoch 20/30 loss 0.1508 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":3989.188239737,"data":"[   66.1 min]   U-Net f2 REAL epoch 30/30 loss 0.1364 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4005.911535121,"data":"[   66.4 min]   U-Net f2 SYNTH epoch 1/30 loss 0.7306 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4144.86365142,"data":"[   68.7 min]   U-Net f2 SYNTH epoch 10/30 loss 0.3529 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4299.629625793,"data":"[   71.3 min]   U-Net f2 SYNTH epoch 20/30 loss 0.2645 (15.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":4454.167470171,"data":"[   73.9 min]   U-Net f2 SYNTH epoch 30/30 loss 0.2339 (15.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":4470.858484334,"data":"[   74.2 min]   U-Net f2 NOCE epoch 1/30 loss 0.7396 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4609.533183631,"data":"[   76.5 min]   U-Net f2 NOCE epoch 10/30 loss 0.3439 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4763.852186408,"data":"[   79.0 min]   U-Net f2 NOCE epoch 20/30 loss 0.2572 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4918.218624155,"data":"[   81.6 min]   U-Net f2 NOCE epoch 30/30 loss 0.2272 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":4926.220450687,"data":"[   81.7 min] fold 2 done in 35.8 min\n"}
+,{"stream_name":"stdout","time":4926.223041299,"data":"[   81.7 min] === fold 3/5: train 295 subj (7079 slices), test 74 subj (1776 slices)\n"}
+,{"stream_name":"stdout","time":4940.903852364,"data":"[   82.0 min]   GAN f3A epoch 1/25 G 10.314 D 0.191 L1 0.0740 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":4999.465308727,"data":"[   83.0 min]   GAN f3A epoch 5/25 G 5.779 D 0.164 L1 0.0339 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":5072.650803155,"data":"[   84.2 min]   GAN f3A epoch 10/25 G 4.975 D 0.188 L1 0.0273 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":5145.867692467,"data":"[   85.4 min]   GAN f3A epoch 15/25 G 4.380 D 0.188 L1 0.0231 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":5219.013790612,"data":"[   86.6 min]   GAN f3A epoch 20/25 G 4.329 D 0.194 L1 0.0222 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":5292.088334641,"data":"[   87.8 min]   GAN f3A epoch 25/25 G 4.219 D 0.198 L1 0.0214 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":5306.89280778,"data":"[   88.1 min]   GAN f3B epoch 1/25 G 10.329 D 0.201 L1 0.0749 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5365.987514489,"data":"[   89.1 min]   GAN f3B epoch 5/25 G 5.832 D 0.176 L1 0.0354 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5439.748328671,"data":"[   90.3 min]   GAN f3B epoch 10/25 G 5.020 D 0.176 L1 0.0279 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5513.519218293,"data":"[   91.5 min]   GAN f3B epoch 15/25 G 4.557 D 0.260 L1 0.0239 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5587.238691361,"data":"[   92.8 min]   GAN f3B epoch 20/25 G 4.272 D 0.190 L1 0.0221 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5661.040447021,"data":"[   94.0 min]   GAN f3B epoch 25/25 G 4.118 D 0.196 L1 0.0210 (14.8 s/epoch)\n"}
+,{"stream_name":"stdout","time":5690.425246637,"data":"[   94.5 min]   U-Net f3 REAL epoch 1/30 loss 0.5985 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":5829.284738522,"data":"[   96.8 min]   U-Net f3 REAL epoch 10/30 loss 0.1841 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":5983.904528169,"data":"[   99.4 min]   U-Net f3 REAL epoch 20/30 loss 0.1420 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6138.119867161,"data":"[  101.9 min]   U-Net f3 REAL epoch 30/30 loss 0.1274 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6154.791795217,"data":"[  102.2 min]   U-Net f3 SYNTH epoch 1/30 loss 0.6986 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6293.628536942,"data":"[  104.5 min]   U-Net f3 SYNTH epoch 10/30 loss 0.3520 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6447.879225753,"data":"[  107.1 min]   U-Net f3 SYNTH epoch 20/30 loss 0.2556 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6602.572036735,"data":"[  109.7 min]   U-Net f3 SYNTH epoch 30/30 loss 0.2268 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6619.23080058,"data":"[  110.0 min]   U-Net f3 NOCE epoch 1/30 loss 0.7086 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6757.686598431,"data":"[  112.3 min]   U-Net f3 NOCE epoch 10/30 loss 0.3470 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":6911.695046298,"data":"[  114.8 min]   U-Net f3 NOCE epoch 20/30 loss 0.2484 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7065.509261063,"data":"[  117.4 min]   U-Net f3 NOCE epoch 30/30 loss 0.2213 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7073.487468306,"data":"[  117.5 min] fold 3 done in 35.8 min\n"}
+,{"stream_name":"stdout","time":7073.490438575,"data":"[  117.5 min] === fold 4/5: train 295 subj (7080 slices), test 74 subj (1775 slices)\n"}
+,{"stream_name":"stdout","time":7087.940684377,"data":"[  117.8 min]   GAN f4A epoch 1/25 G 10.160 D 0.199 L1 0.0731 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7145.756446645,"data":"[  118.7 min]   GAN f4A epoch 5/25 G 5.864 D 0.169 L1 0.0352 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7217.816549033,"data":"[  119.9 min]   GAN f4A epoch 10/25 G 5.003 D 0.180 L1 0.0276 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7289.691366241,"data":"[  121.1 min]   GAN f4A epoch 15/25 G 4.600 D 0.186 L1 0.0242 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7361.79564126,"data":"[  122.3 min]   GAN f4A epoch 20/25 G 4.385 D 0.191 L1 0.0226 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7433.860800501,"data":"[  123.5 min]   GAN f4A epoch 25/25 G 4.205 D 0.195 L1 0.0212 (14.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":7448.413241981,"data":"[  123.8 min]   GAN f4B epoch 1/25 G 10.431 D 0.198 L1 0.0759 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":7506.605127278,"data":"[  124.8 min]   GAN f4B epoch 5/25 G 5.535 D 0.181 L1 0.0327 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":7579.68050669,"data":"[  126.0 min]   GAN f4B epoch 10/25 G 4.870 D 0.183 L1 0.0267 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":7653.46518793,"data":"[  127.2 min]   GAN f4B epoch 15/25 G 4.506 D 0.191 L1 0.0238 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":7727.481521413,"data":"[  128.4 min]   GAN f4B epoch 20/25 G 4.300 D 0.195 L1 0.0221 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":7801.112903344,"data":"[  129.7 min]   GAN f4B epoch 25/25 G 3.958 D 0.193 L1 0.0202 (14.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":7831.959271574,"data":"[  130.2 min]   U-Net f4 REAL epoch 1/30 loss 0.6086 (15.3 s/epoch)\n"}
+,{"stream_name":"stdout","time":7970.504385116,"data":"[  132.5 min]   U-Net f4 REAL epoch 10/30 loss 0.1991 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8124.593324577,"data":"[  135.1 min]   U-Net f4 REAL epoch 20/30 loss 0.1511 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8278.712339844,"data":"[  137.6 min]   U-Net f4 REAL epoch 30/30 loss 0.1364 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8296.410996571,"data":"[  137.9 min]   U-Net f4 SYNTH epoch 1/30 loss 0.7036 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8434.808056085,"data":"[  140.2 min]   U-Net f4 SYNTH epoch 10/30 loss 0.3496 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8588.983751836,"data":"[  142.8 min]   U-Net f4 SYNTH epoch 20/30 loss 0.2470 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8743.322209212,"data":"[  145.4 min]   U-Net f4 SYNTH epoch 30/30 loss 0.2193 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8759.980905883,"data":"[  145.6 min]   U-Net f4 NOCE epoch 1/30 loss 0.7105 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":8898.980665102,"data":"[  148.0 min]   U-Net f4 NOCE epoch 10/30 loss 0.3512 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":9053.488790163,"data":"[  150.5 min]   U-Net f4 NOCE epoch 20/30 loss 0.2469 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":9207.301213641,"data":"[  153.1 min]   U-Net f4 NOCE epoch 30/30 loss 0.2184 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":9215.268391802,"data":"[  153.2 min] fold 4 done in 35.7 min\n"}
+,{"stream_name":"stdout","time":9215.270799296,"data":"[  153.2 min] === fold 5/5: train 296 subj (7103 slices), test 73 subj (1752 slices)\n"}
+,{"stream_name":"stdout","time":9229.860553769,"data":"[  153.5 min]   GAN f5A epoch 1/25 G 10.954 D 0.195 L1 0.0803 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9288.096153398,"data":"[  154.4 min]   GAN f5A epoch 5/25 G 6.040 D 0.162 L1 0.0361 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9360.72555256,"data":"[  155.7 min]   GAN f5A epoch 10/25 G 5.234 D 0.175 L1 0.0292 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":9433.281440683,"data":"[  156.9 min]   GAN f5A epoch 15/25 G 4.784 D 0.186 L1 0.0257 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":9506.028931172,"data":"[  158.1 min]   GAN f5A epoch 20/25 G 4.535 D 0.190 L1 0.0236 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":9578.790375659,"data":"[  159.3 min]   GAN f5A epoch 25/25 G 4.346 D 0.192 L1 0.0223 (14.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":9593.451934428,"data":"[  159.5 min]   GAN f5B epoch 1/25 G 9.557 D 0.210 L1 0.0682 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9651.93551306,"data":"[  160.5 min]   GAN f5B epoch 5/25 G 5.515 D 0.179 L1 0.0328 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9724.927531479,"data":"[  161.7 min]   GAN f5B epoch 10/25 G 4.731 D 0.184 L1 0.0257 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9798.018085024,"data":"[  162.9 min]   GAN f5B epoch 15/25 G 4.327 D 0.193 L1 0.0227 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9871.140269359,"data":"[  164.2 min]   GAN f5B epoch 20/25 G 4.095 D 0.197 L1 0.0209 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9944.187466648,"data":"[  165.4 min]   GAN f5B epoch 25/25 G 3.566 D 0.220 L1 0.0184 (14.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":9974.13665507,"data":"[  165.9 min]   U-Net f5 REAL epoch 1/30 loss 0.5711 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10112.781874554,"data":"[  168.2 min]   U-Net f5 REAL epoch 10/30 loss 0.1861 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10266.544857816,"data":"[  170.8 min]   U-Net f5 REAL epoch 20/30 loss 0.1449 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10420.267210625,"data":"[  173.3 min]   U-Net f5 REAL epoch 30/30 loss 0.1303 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10437.764489705,"data":"[  173.6 min]   U-Net f5 SYNTH epoch 1/30 loss 0.6751 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10576.413887868,"data":"[  175.9 min]   U-Net f5 SYNTH epoch 10/30 loss 0.3511 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10730.453926453,"data":"[  178.5 min]   U-Net f5 SYNTH epoch 20/30 loss 0.2471 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10885.011699243,"data":"[  181.1 min]   U-Net f5 SYNTH epoch 30/30 loss 0.2184 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":10901.637691801,"data":"[  181.3 min]   U-Net f5 NOCE epoch 1/30 loss 0.6721 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":11039.96797919,"data":"[  183.6 min]   U-Net f5 NOCE epoch 10/30 loss 0.3475 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":11193.779235474,"data":"[  186.2 min]   U-Net f5 NOCE epoch 20/30 loss 0.2534 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":11348.056848097,"data":"[  188.8 min]   U-Net f5 NOCE epoch 30/30 loss 0.2224 (15.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":11356.085051791,"data":"[  188.9 min] fold 5 done in 35.7 min\n"}
+,{"stream_name":"stdout","time":11385.399313506,"data":"[  189.4 min]   GAN abl-full epoch 1/25 G 8.333 D 0.166 L1 0.0565 (29.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":11502.211365301,"data":"[  191.3 min]   GAN abl-full epoch 5/25 G 5.497 D 0.177 L1 0.0322 (29.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":11648.585327334,"data":"[  193.8 min]   GAN abl-full epoch 10/25 G 4.671 D 0.186 L1 0.0256 (29.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":11794.69821505,"data":"[  196.2 min]   GAN abl-full epoch 15/25 G 4.440 D 0.191 L1 0.0234 (29.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":11939.524863936,"data":"[  198.6 min]   GAN abl-full epoch 20/25 G 4.140 D 0.219 L1 0.0214 (29.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":12084.463696598,"data":"[  201.0 min]   GAN abl-full epoch 25/25 G 4.096 D 0.198 L1 0.0208 (29.1 s/epoch)\n"}
+,{"stream_name":"stdout","time":12089.380132075,"data":"[  201.1 min] ablation full: {'arm': 'full', 'params': 1445729, 'skipped': False, 'psnr': 23.26535927014308, 'ssim': 0.840792850297582, 'mae': 0.03553389948521382, 'ssim_wt': 0.4799584814872578, 'mae_et': 0.2454683177297908, 'dropin_WT': 0.8858900086285949, 'dropin_TC': 0.5342440243113268, 'dropin_ET': 0.28860125718882407}\n"}
+,{"stream_name":"stdout","time":12112.781911585,"data":"[  201.5 min]   GAN abl-no_RDEB epoch 1/25 G 8.099 D 0.204 L1 0.0555 (23.4 s/epoch)\n"}
+,{"stream_name":"stdout","time":12200.589981508,"data":"[  203.0 min]   GAN abl-no_RDEB epoch 5/25 G 5.623 D 0.173 L1 0.0333 (22.2 s/epoch)\n"}
+,{"stream_name":"stdout","time":12309.981706866,"data":"[  204.8 min]   GAN abl-no_RDEB epoch 10/25 G 4.922 D 0.184 L1 0.0272 (22.1 s/epoch)\n"}
+,{"stream_name":"stdout","time":12419.3251732,"data":"[  206.6 min]   GAN abl-no_RDEB epoch 15/25 G 4.580 D 0.190 L1 0.0243 (22.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":12528.56267587,"data":"[  208.5 min]   GAN abl-no_RDEB epoch 20/25 G 4.397 D 0.194 L1 0.0230 (22.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":12637.874501316,"data":"[  210.3 min]   GAN abl-no_RDEB epoch 25/25 G 4.195 D 0.196 L1 0.0214 (21.9 s/epoch)\n"}
+,{"stream_name":"stdout","time":12641.899196545,"data":"[  210.3 min] ablation no_RDEB: {'arm': 'no_RDEB', 'params': 1446552, 'skipped': False, 'psnr': 23.100431805795377, 'ssim': 0.8331442410881454, 'mae': 0.036025164767534486, 'ssim_wt': 0.4622768215354064, 'mae_et': 0.26164142325983947, 'dropin_WT': 0.8879643414373571, 'dropin_TC': 0.5139170801238965, 'dropin_ET': 0.27650300795891}\n"}
+,{"stream_name":"stdout","time":12669.61327691,"data":"[  210.8 min]   GAN abl-no_Transformer epoch 1/25 G 8.092 D 0.197 L1 0.0550 (27.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":12780.147834823,"data":"[  212.6 min]   GAN abl-no_Transformer epoch 5/25 G 5.584 D 0.177 L1 0.0329 (27.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":12918.050798762,"data":"[  214.9 min]   GAN abl-no_Transformer epoch 10/25 G 4.893 D 0.188 L1 0.0270 (27.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":13055.802866817,"data":"[  217.2 min]   GAN abl-no_Transformer epoch 15/25 G 4.556 D 0.194 L1 0.0242 (27.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":13193.45376322,"data":"[  219.5 min]   GAN abl-no_Transformer epoch 20/25 G 4.344 D 0.197 L1 0.0226 (27.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":13331.13722888,"data":"[  221.8 min]   GAN abl-no_Transformer epoch 25/25 G 4.182 D 0.200 L1 0.0214 (27.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":13335.081355873,"data":"[  221.9 min] ablation no_Transformer: {'arm': 'no_Transformer', 'params': 1458913, 'skipped': False, 'psnr': 23.0575365859109, 'ssim': 0.8340734121230271, 'mae': 0.03622957812239382, 'ssim_wt': 0.4730938875782948, 'mae_et': 0.25837280329619866, 'dropin_WT': 0.8879894946297376, 'dropin_TC': 0.534669148996615, 'dropin_ET': 0.28827266802045204}\n"}
+,{"stream_name":"stdout","time":13363.70775325,"data":"[  222.4 min]   GAN abl-no_edge_loss epoch 1/25 G 6.363 D 0.180 L1 0.0573 (28.6 s/epoch)\n"}
+,{"stream_name":"stdout","time":13477.842919675,"data":"[  224.3 min]   GAN abl-no_edge_loss epoch 5/25 G 3.821 D 0.206 L1 0.0333 (28.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":13620.468874603,"data":"[  226.6 min]   GAN abl-no_edge_loss epoch 10/25 G 3.134 D 0.212 L1 0.0266 (28.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":13763.028479785,"data":"[  229.0 min]   GAN abl-no_edge_loss epoch 15/25 G 2.939 D 0.208 L1 0.0246 (28.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":13905.61349273,"data":"[  231.4 min]   GAN abl-no_edge_loss epoch 20/25 G 2.746 D 0.335 L1 0.0222 (28.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":14048.138634929,"data":"[  233.8 min]   GAN abl-no_edge_loss epoch 25/25 G 2.605 D 0.215 L1 0.0216 (28.5 s/epoch)\n"}
+,{"stream_name":"stdout","time":14052.129743894,"data":"[  233.8 min] ablation no_edge_loss: {'arm': 'no_edge_loss', 'params': 1445729, 'skipped': False, 'psnr': 22.874491163202233, 'ssim': 0.8268422472987089, 'mae': 0.0372304809899835, 'ssim_wt': 0.4532333143882143, 'mae_et': 0.23428851429408676, 'dropin_WT': 0.8868085569044937, 'dropin_TC': 0.5495090473854632, 'dropin_ET': 0.3143886618169156}\n"}
+,{"stream_name":"stdout","time":14080.861038253,"data":"[  234.3 min]   GAN abl-no_FFT_loss epoch 1/25 G 8.235 D 0.165 L1 0.0566 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14195.619929607,"data":"[  236.2 min]   GAN abl-no_FFT_loss epoch 5/25 G 5.395 D 0.176 L1 0.0320 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14339.130949923,"data":"[  238.6 min]   GAN abl-no_FFT_loss epoch 10/25 G 4.691 D 0.185 L1 0.0259 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14483.090739526,"data":"[  241.0 min]   GAN abl-no_FFT_loss epoch 15/25 G 4.402 D 0.190 L1 0.0235 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14626.599036958,"data":"[  243.4 min]   GAN abl-no_FFT_loss epoch 20/25 G 4.091 D 0.196 L1 0.0216 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14770.123292857,"data":"[  245.8 min]   GAN abl-no_FFT_loss epoch 25/25 G 3.991 D 0.202 L1 0.0207 (28.7 s/epoch)\n"}
+,{"stream_name":"stdout","time":14774.114708135,"data":"[  245.9 min] ablation no_FFT_loss: {'arm': 'no_FFT_loss', 'params': 1445729, 'skipped': False, 'psnr': 23.319637553111928, 'ssim': 0.8393153392181203, 'mae': 0.03526728524842723, 'ssim_wt': 0.4847039283470579, 'mae_et': 0.24366581987179636, 'dropin_WT': 0.888010351929314, 'dropin_TC': 0.5493118707402103, 'dropin_ET': 0.30320666637202187}\n"}
+,{"stream_name":"stdout","time":14794.197820261,"data":"[  246.2 min]   GAN abl-baseline_all_off epoch 1/25 G 6.525 D 0.192 L1 0.0603 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":14874.148656437,"data":"[  247.5 min]   GAN abl-baseline_all_off epoch 5/25 G 3.920 D 0.204 L1 0.0351 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":14974.40159761,"data":"[  249.2 min]   GAN abl-baseline_all_off epoch 10/25 G 3.322 D 0.205 L1 0.0292 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":15074.369934525,"data":"[  250.9 min]   GAN abl-baseline_all_off epoch 15/25 G 3.019 D 0.205 L1 0.0261 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":15174.319029072,"data":"[  252.5 min]   GAN abl-baseline_all_off epoch 20/25 G 2.887 D 0.200 L1 0.0245 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":15274.07195238,"data":"[  254.2 min]   GAN abl-baseline_all_off epoch 25/25 G 2.775 D 0.199 L1 0.0234 (20.0 s/epoch)\n"}
+,{"stream_name":"stdout","time":15277.405946213,"data":"[  254.3 min] ablation baseline_all_off: {'arm': 'baseline_all_off', 'params': 1459736, 'skipped': False, 'psnr': 22.737958374861126, 'ssim': 0.8198875319044869, 'mae': 0.03767274985705274, 'ssim_wt': 0.43671445371248757, 'mae_et': 0.2581265534724345, 'dropin_WT': 0.8851634379291486, 'dropin_TC': 0.49055688756560445, 'dropin_ET': 0.23368759929990185}\n"}
+,{"stream_name":"stdout","time":15278.914340927,"data":"\n"}
+,{"stream_name":"stdout","time":15278.914368848,"data":"=== PRIMARY (ET/TC/WT present, subject-level) ===\n"}
+,{"stream_name":"stdout","time":15278.914373681,"data":"WT SYNTH vs NOCE  n=369  0.883 vs 0.884  diff -0.000 [-0.003, +0.002]  p_W=0.52  p_Holm=1  d_z=-0.02\n"}
+,{"stream_name":"stdout","time":15278.914377695,"data":"WT  REAL vs SYNTH n=369  0.887 vs 0.883  diff +0.004 [-0.001, +0.009]  p_W=1.6e-08  p_Holm=7.9e-08  d_z=0.08\n"}
+,{"stream_name":"stdout","time":15278.914381658,"data":"WT  REAL vs NOCE  n=369  0.887 vs 0.884  diff +0.003 [-0.001, +0.008]  p_W=1.1e-07  p_Holm=4.5e-07  d_z=0.08\n"}
+,{"stream_name":"stdout","time":15278.914385531,"data":"TC SYNTH vs NOCE  n=369  0.645 vs 0.645  diff +0.000 [-0.009, +0.010]  p_W=0.87  p_Holm=1  d_z=0.00\n"}
+,{"stream_name":"stdout","time":15278.914389267,"data":"TC  REAL vs SYNTH n=369  0.802 vs 0.645  diff +0.157 [+0.138, +0.176]  p_W=1.2e-42  p_Holm=6.9e-42  d_z=0.85\n"}
+,{"stream_name":"stdout","time":15278.914393013,"data":"TC  REAL vs NOCE  n=369  0.802 vs 0.645  diff +0.157 [+0.138, +0.176]  p_W=7.6e-43  p_Holm=5.3e-42  d_z=0.82\n"}
+,{"stream_name":"stdout","time":15278.914396858,"data":"ET SYNTH vs NOCE  n=342  0.424 vs 0.432  diff -0.008 [-0.020, +0.003]  p_W=0.27  p_Holm=0.8  d_z=-0.07\n"}
+,{"stream_name":"stdout","time":15278.914401017,"data":"ET  REAL vs SYNTH n=342  0.775 vs 0.424  diff +0.351 [+0.331, +0.371]  p_W=5.9e-57  p_Holm=5.4e-56  d_z=1.85\n"}
+,{"stream_name":"stdout","time":15278.914404856,"data":"ET  REAL vs NOCE  n=342  0.775 vs 0.432  diff +0.343 [+0.322, +0.363]  p_W=8.1e-57  p_Holm=6.4e-56  d_z=1.78\n"}
+,{"stream_name":"stdout","time":15278.91441016,"data":"fidelity {\"psnr\": {\"n\": 8855, \"mean\": 22.839913768542143, \"sd\": 3.1492333132919446}, \"ssim\": {\"n\": 8855, \"mean\": 0.825700635670404, \"sd\": 0.0562265729638793}, \"mae\": {\"n\": 8855, \"mean\": 0.037322367437526725, \"sd\": 0.020549426009259953}, \"ssim_wt\": {\"n\": 8674, \"mean\": 0.4540033452812234, \"sd\": 0.1963740974613591}, \"mae_wt\": {\"n\": 8674, \"mean\": 0.12856513414791135, \"sd\": 0.07166088455094743}, \"mae_et\": {\"n\": 4952, \"mean\": 0.24656101508712644, \"sd\": 0.10328964627976796}}\n"}
+,{"stream_name":"stdout","time":15278.914425744,"data":"ablation [{\"arm\": \"full\", \"params\": 1445729, \"skipped\": false, \"psnr\": 23.26535927014308, \"ssim\": 0.840792850297582, \"mae\": 0.03553389948521382, \"ssim_wt\": 0.4799584814872578, \"mae_et\": 0.2454683177297908, \"dropin_WT\": 0.8858900086285949, \"dropin_TC\": 0.5342440243113268, \"dropin_ET\": 0.28860125718882407}, {\"arm\": \"no_RDEB\", \"params\": 1446552, \"skipped\": false, \"psnr\": 23.100431805795377, \"ssim\": 0.8331442410881454, \"mae\": 0.036025164767534486, \"ssim_wt\": 0.4622768215354064, \"mae_et\": 0.26164142325983947, \"dropin_WT\": 0.8879643414373571, \"dropin_TC\": 0.5139170801238965, \"dropin_ET\": 0.27650300795891}, {\"arm\": \"no_Transformer\", \"params\": 1458913, \"skipped\": false, \"psnr\": 23.0575365859109, \"ssim\": 0.8340734121230271, \"mae\": 0.03622957812239382, \"ssim_wt\": 0.4730938875782948, \"mae_et\": 0.25837280329619866, \"dropin_WT\": 0.8879894946297376, \"dropin_TC\": 0.534669148996615, \"dropin_ET\": 0.28827266802045204}, {\"arm\": \"no_edge_loss\", \"params\": 1445729, \"skipped\": false, \"psnr\": 22.874491163202233, \"ssim\": 0.8268422472987089, \"mae\": 0.0372304809899835, \"ssim_wt\": 0.4532333143882143, \"mae_et\": 0.23428851429408676, \"dropin_WT\": 0.8868085569044937, \"dropin_TC\": 0.5495090473854632, \"dropin_ET\": 0.3143886618169156}, {\"arm\": \"no_FFT_loss\", \"params\": 1445729, \"skipped\": false, \"psnr\": 23.319637553111928, \"ssim\": 0.8393153392181203, \"mae\": 0.03526728524842723, \"ssim_wt\": 0.4847039283470579, \"mae_et\": 0.24366581987179636, \"dropin_WT\": 0.888010351929314, \"dropin_TC\": 0.5493118707402103, \"dropin_ET\": 0.30320666637202187}, {\"arm\": \"baseline_all_off\", \"params\": 1459736, \"skipped\": false, \"psnr\": 22.737958374861126, \"ssim\": 0.8198875319044869, \"mae\": 0.03767274985705274, \"ssim_wt\": 0.43671445371248757, \"mae_et\": 0.2581265534724345, \"dropin_WT\": 0.8851634379291486, \"dropin_TC\": 0.49055688756560445, \"dropin_ET\": 0.23368759929990185}]\n"}
+,{"stream_name":"stdout","time":15278.914478569,"data":"[  254.3 min] ALL DONE\n"}
+,{"stream_name":"stderr","time":15284.690310919,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15284.690357273,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15284.902864825,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15284.902900652,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15285.733126638,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":15285.831049283,"data":"[NbConvertApp] Writing 69361 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":15288.321140189,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15289.107504243,"data":"[NbConvertApp] Writing 562487 bytes to __results__.html\n"}
+]
