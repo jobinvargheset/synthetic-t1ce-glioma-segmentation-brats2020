@@ -1,5 +1,7 @@
 # Synthetic T1ce for glioma segmentation: a pre-specified, cross-fitted evaluation on BraTS 2020
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25070565.svg)](https://doi.org/10.5281/zenodo.25070565)
+
 Code and results for the article
 
 > Varghese, J. (2026). *Does synthetic contrast enhancement help glioma segmentation? A pre-specified, cross-fitted evaluation of transformer-GAN T1ce synthesis on BraTS 2020.* Manuscript submitted.
@@ -26,7 +28,7 @@ Mean per-subject Dice. Synthetic T1ce gives no measurable benefit over having no
 
 | Path | What it is |
 |---|---|
-| `aavit_rerun.ipynb` / `aavit_rerun.py` | The Kaggle notebook that produced every result (NVIDIA Tesla T4, 4.24 h). The `.py` file holds the same code. |
+| `aavit_rerun.ipynb` / `aavit_rerun.py` | The [Kaggle notebook](https://www.kaggle.com/code/jobinvarghese1/vision-transformer-vit-on-brats2020-dataset) that produced every result (NVIDIA Tesla T4, 4.24 h). The `.py` file holds the same code. |
 | `DESIGN.md` | The pre-specified design, written before the run. |
 | `HOW_TO_RUN.md` | How the notebook is set up on Kaggle, the outputs it writes, and the checks made before the run. |
 | `RESULTS_SUMMARY.md` | Run checks, primary endpoints, paired tests and the ablation. |
